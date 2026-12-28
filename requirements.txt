@@ -1,0 +1,6 @@
+torch>=2.5
+torchvision>=0.20
+numpy>=1.26
+Pillow>=10
+scikit-image>=0.22
+tqdm>=4.66
